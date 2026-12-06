@@ -77,6 +77,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [GuessTheArt](https://guessthe.art/help) - Given a picture, guess the words used to generate it.
 
+[Guess the Animal](https://guesstheanimalgame.com/) - Daily 365-species animal taxonomy and verified wildlife sound guessing game (free, ad-free).
+
 [Hardle](https://hardle.herokuapp.com/) - Wordle but tiles have random colours for hint.
 
 [Heardle](https://www.spotify.com/heardle/?type=auto&message=no-local-storage) - Guess music from intro
