@@ -35,6 +35,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Crosswordle](https://crosswordle.vercel.app/?daily=1) - Wordle but idk, couldn't understand.
 
+[Dad's Garden Hose](https://lieofsight.com/hose) - Daily puzzle: turn the pieces of a garden hose until every flower bed gets water and nothing leaks.
+
 [Diffudle](http://diffudle.com/) - A Mix of Wordle, Wheel Of Fortune and Stable Diffusion. Users are given an AI generated image by the "hidden" prompt. They have to try to guess the prompt from the image.
 
 [Doggle](https://doggle.app/) - Guess breeds of mix breed dogs.
@@ -44,6 +46,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 [Dordle](https://dordlegame.io/) -  Wordle with two words to guess instead of just one.
 
 [Duotrigordle](https://duotrigordle.com/#) - Wordle but you have to guess 32 words in 37 tries.
+
+[Dusty's Rounds](https://lieofsight.com/dusty) - Daily puzzle: give a robot vacuum a short row of moves that it repeats until every crumb is gone.
 
 [Equatle](http://www.equatle.com/) - Wordle but you have to guess math equations.
 
@@ -85,11 +89,15 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Kilorlde](https://jonesnxt.github.io/kilordle/) - Wordle but you have to guess 1000 words in 1005 tries.
 
+[Lacey's Web](https://lieofsight.com/web) - Daily puzzle where you spin threads so every knot in a spider's web has its number.
+
 [Letterle](https://edjefferson.com/letterle/) - Wordle but you have to guess 1 letter.
 
 [Lewdle](https://www.lewdlegame.com/) - Wordle with Bad words.
 
 [Lexli](https://lexli.gr/) - Wordle in Greek
+
+[Lie of Sight](https://lieofsight.com/case) - Daily deduction puzzle: a family says what they could see, and one of them is lying.
 
 [Mathler](https://www.mathler.com/) - Wordle but you have to guess Math equations.
 
@@ -132,6 +140,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 [Reversle](https://reversle.net/) - Wordle but the answer is already given.
 
 [Revertle](https://www.puppetsquid.com/revertle/) - Wordle but you're given a word and you've to make words without the given word's letters.
+
+[Rex's Fetch](https://lieofsight.com/fetch) - Daily path puzzle: lead Rex the dog through every square of the yard to his ball without crossing his trail.
 
 [Scholardle](https://www.scholardle.com/) - Wordle for academic words.
 
