@@ -85,6 +85,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Kilorlde](https://jonesnxt.github.io/kilordle/) - Wordle but you have to guess 1000 words in 1005 tries.
 
+[Krillion Today Unlimited](https://krilliontoday.com/unlimited) - Daily and unlimited rare-answer trivia with 7 timed prompts (25s each), 182 original prompts, and 6 native languages — free, no signup.
+
 [Letterle](https://edjefferson.com/letterle/) - Wordle but you have to guess 1 letter.
 
 [Lewdle](https://www.lewdlegame.com/) - Wordle with Bad words.
