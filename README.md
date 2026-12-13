@@ -77,6 +77,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [GuessTheArt](https://guessthe.art/help) - Given a picture, guess the words used to generate it.
 
+[GTA6dle](https://gta6dle.app/) - Daily GTA 6 crossword: place a rack of letter tiles instead of typing, six interlocking clues, one card pulled per closed grid.
+
 [Hardle](https://hardle.herokuapp.com/) - Wordle but tiles have random colours for hint.
 
 [Heardle](https://www.spotify.com/heardle/?type=auto&message=no-local-storage) - Guess music from intro
