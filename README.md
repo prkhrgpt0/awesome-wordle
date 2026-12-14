@@ -79,6 +79,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Hardle](https://hardle.herokuapp.com/) - Wordle but tiles have random colours for hint.
 
+[Hot or Cold (DailiesPlay)](https://dailiesplay.com/hot-or-cold/) - Daily semantic temperature word-guessing puzzle with live heat trail and unlimited mode.
+
 [Heardle](https://www.spotify.com/heardle/?type=auto&message=no-local-storage) - Guess music from intro
 
 [JoinedWords](https://jw-daily.web.app/#/) - Guess words based on clues.
