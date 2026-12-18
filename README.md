@@ -17,6 +17,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [ArWordle](https://arwordle.netlify.app/) - Arabic Wordle
 
+[Blitzillion](https://blitzillion.io/) - Daily NFL rarity quiz: name the rarest NFL player, team or quarterback you can think of. 7 prompts, 25 seconds each; rare answers score more.
+
 [Bardle](https://shakespearegeek.github.io/bardle/) - Wordle with Shakespeare Quotes.
 
 [Bookli](https://bookli.co.uk/) - Guess Book lines.
