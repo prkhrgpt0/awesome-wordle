@@ -109,6 +109,9 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Pedantle](https://cemantle.certitudes.org/pedantle) - Wordle but you have to guess the complete wikipedia article.
 
+
+[Perceptle Play](https://perceptleplay.com/) - Free daily 5-test visual perception game (Count, Track, Angle, Tempo, and Split) scored 0-100 on a radar chart, with endless and archive modes, no sign-up.
+
 [Pimantle](https://semantle.pimanrul.es/) - Semantle/Cemantle but with a 2D map of word closeness
 
 [Poetle](https://poeltl.dunk.town/) - Wordle but you have to guess NBA players.
