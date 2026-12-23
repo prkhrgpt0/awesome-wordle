@@ -21,6 +21,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Bookli](https://bookli.co.uk/) - Guess Book lines.
 
+[Bookillion](https://bookillion.io/) - A free daily books and reading rarity quiz. Name authors, books, characters, and fantasy/romance series; rarer answers score more.
+
 [Brdl](https://brdl.alex.gd/) - Guess daily bird banding code.
 
 [Byrdle](https://www.byrdle.net/) - Wordle for choral music.
