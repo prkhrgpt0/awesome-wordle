@@ -103,6 +103,8 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Optimle](https://optimle.meow.garden/) - Optimized wordle.
 
+[Otakillion](https://otakillion.io/) - A free daily anime and manga rarity quiz. Name series, characters, manga and studios; rarer answers score more.
+
 [Pawrdle](https://www.pawrdle.com/) - Pet themed wordle.
 
 [Passwordle](https://passwordle.com/) - Wordle for cracking passwords.
