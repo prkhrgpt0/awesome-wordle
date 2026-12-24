@@ -138,6 +138,7 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 [Sedecordle](https://www.sedecordle.com/) - Wordle but you have to simultaneously guess 16 words in 21 tries.
 
 [Semantle](https://semantle.com/) - Wordle but you're given temperature of closeness to the chosen word.
+[Spelling Bee Answers Today](https://spellingbeeanswerstoday.com/) - Wordle but with the NYT Spelling Bee: daily answers, hints, pangram and a free solver.
 
 [Squareword](https://squareword.org/) - Wordle but words form both horizontally and vertically.
 
