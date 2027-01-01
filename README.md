@@ -161,7 +161,11 @@ I'm curating a list of all wordle like games. Feel free to play and contribute!!
 
 [Waffle](https://wafflegame.net/) - Wordle but you have to create words horizontally and vertically.
 
+[Walk and Guess](https://walkandguess.com/?utm_source=awesome_wordle) - 3D world city exploration guessing game across hundreds of historic world cities in 180+ countries (with new ones added regularly), real-time weather, and cultural cards.
+
 [Weaver](https://wordwormdormdork.com/) - Join connection between two words.
+
+[Wherele](https://wherele.com/?utm_source=awesome_wordle) - 5-stop World Tour audio guessing game across 100+ world languages and regional accents (with 18 UI languages).
 
 [Weredle](https://weredle.netlify.app/) - Wordle but system might lie to you.
 
